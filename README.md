@@ -1,314 +1,336 @@
 
-<!-- ===================================================== -->
-<!--                  PROFILE HEADER                         -->
-<!-- ===================================================== -->
+<div align="center">
 
-<h1 align="center">Sathya Vardhan Reddy</h1>
+# Sathya Vardhan Reddy
 
-<h3 align="center">
-  Software Engineer | Java Backend | Distributed Systems | AI Engineering
-</h3>
+### Software Engineer · Backend & Distributed Systems · AI Engineering
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&lines=Designing+Backend+Systems+That+Scale;Building+Event-Driven+Microservices;Engineering+AI-Powered+Applications;Focused+on+Clean+Code+%26+System+Design" alt="Typing SVG" />
-  </a>
-</p>
+Building scalable backend systems, event-driven applications, and AI-powered products.
 
-<p align="center">
-  <a href="https://github.com/SathyaReddy515">
-    <img src="https://komarev.com/ghpvc/?username=SathyaReddy515&style=flat-square&color=blue" alt="Profile Views"/>
-  </a>
-  <a href="https://github.com/SathyaReddy515?tab=followers">
-    <img src="https://img.shields.io/github/followers/SathyaReddy515?style=flat-square" alt="Followers"/>
-  </a>
-  <img src="https://img.shields.io/badge/Focus-Backend%20Engineering-0A66C2?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Learning-success?style=flat-square"/>
-</p>
+<br/>
 
----
+<a href="https://github.com/SathyaReddy515">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" />
+</a>
+<a href="https://www.linkedin.com/in/gurreddy-sathya-vardhan-reddy/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+<a href="https://leetcode.com/u/gurreddysathya382/">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
+<a href="mailto:gurreddysathya382@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-<!-- ===================================================== -->
-<!--                    INTRODUCTION                         -->
-<!-- ===================================================== -->
+<br/><br/>
 
-## 👨‍💻 Engineering Profile
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&lines=Designing+Backend+Systems+That+Scale;Building+Event-Driven+Microservices;Engineering+AI-Powered+Applications;Exploring+Distributed+Systems+%26+System+Design" />
 
-I'm a Computer Science Engineering student specializing in AI & ML at Chandigarh University, graduating in 2027.
-
-My primary interest is **building software systems that are reliable, maintainable, and scalable beyond a single application or service.**
-
-I enjoy working on backend architecture, distributed communication, database design, API development, and AI-powered systems.
-
-Rather than focusing only on frameworks, I aim to understand how software components interact, how data flows through a system, and how engineering decisions affect reliability and maintainability.
-
-### What I work on
-
-- Designing backend services with Java and Spring Boot
-- Building event-driven applications using Apache Kafka
-- Implementing real-time location and proximity-based functionality using Redis GEO
-- Developing AI applications with RAG, embeddings, and structured retrieval
-- Building full-stack applications with React and Next.js
-- Exploring system design, distributed systems, and software engineering practices
+</div>
 
 ---
 
-<!-- ===================================================== -->
-<!--                   ENGINEERING WORK                      -->
-<!-- ===================================================== -->
+<div align="center">
 
-## 🏗️ Selected Engineering Projects
+### NAVIGATION
 
-These projects represent the systems I have designed and the engineering problems I have worked on.
+[About](#-about-me) • [Projects](#-featured-projects) • [Tech Stack](#-technical-toolkit) • [Achievements](#-problem-solving) • [Certifications](#-certifications) • [Education](#-education) • [Contact](#-connect-with-me)
+
+</div>
 
 ---
 
-### 01. AI SellerOS
+## 👨‍💻 About Me
 
+I'm a Computer Science Engineering student specializing in **Artificial Intelligence & Machine Learning at Chandigarh University**, graduating in 2027.
+
+My interest lies in building software systems that are reliable, maintainable, and scalable beyond a single application or service.
+
+I enjoy exploring the intersection of **Backend Engineering, Distributed Systems, and AI Engineering** — from designing service communication and database architectures to integrating intelligent workflows into real-world applications.
+
+<table>
+<tr>
+<td width="50%">
+
+### ⚡ Backend Engineering
+
+Java · Spring Boot · REST APIs · Microservices
+
+</td>
+<td width="50%">
+
+### 🔄 Distributed Systems
+
+Apache Kafka · Redis GEO · Event-Driven Architecture
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🤖 AI Engineering
+
+RAG · Embeddings · Vector Search · AI Agents
+
+</td>
+<td width="50%">
+
+### 🌐 Full-Stack Development
+
+React · Next.js · TypeScript · PostgreSQL
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+### 🧠 AI SellerOS
 **AI-Powered E-Commerce Seller Operations Platform**
 
 <a href="https://github.com/SathyaReddy515/AI-SellerOS">
-  <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/Explore_Project-181717?style=for-the-badge&logo=github" />
 </a>
 
-<kbd>React</kbd> <kbd>TypeScript</kbd> <kbd>FastAPI</kbd> <kbd>Spring Boot</kbd> <kbd>PostgreSQL</kbd> <kbd>pgvector</kbd> <kbd>Docker</kbd>
+<br/><br/>
 
-#### Engineering Problem
+<img src="https://skillicons.dev/icons?i=react,ts,python,fastapi,spring,postgres,docker" />
 
-Supplier product information is often distributed across multiple document formats and requires substantial manual effort before it can be published to e-commerce marketplaces.
+</div>
 
-#### System Design
+> Transforming supplier product documents into marketplace-ready catalogs through AI-powered processing, retrieval, and validation.
 
-- Built a full-stack AI platform for converting supplier documents into marketplace-ready catalogs.
-- Implemented a multi-stage processing pipeline for document extraction, classification, enrichment, and validation.
-- Designed dual-grounded retrieval using PostgreSQL pgvector for seller knowledge and compliance information.
-- Integrated confidence-based validation to route AI outputs below 70% confidence for human review.
-- Added source-document citations to support review of AI-generated results.
-- Developed marketplace adapters for Amazon, Shopify, Walmart, and eBay.
+**Engineering Highlights**
 
-#### Engineering Focus
+- Built a full-stack platform for processing supplier documents into structured product catalogs.
+- Designed a six-stage AI pipeline for extraction, classification, enrichment, and validation.
+- Implemented dual-grounded RAG using PostgreSQL and pgvector.
+- Added confidence-based human review for outputs below 70%.
+- Integrated source-document citations to improve traceability and review.
+- Designed marketplace adapters for Amazon, Shopify, Walmart, and eBay.
 
-`Document Processing` · `RAG` · `Pipeline Design` · `AI Validation` · `Human-in-the-Loop`
+<sub>Document Processing · RAG · Pipeline Design · AI Validation · Human-in-the-Loop</sub>
 
 ---
 
-### 02. Ride-Sharing Microservices Platform
+<div align="center">
 
-**Event-Driven Ride Booking and Driver Matching Backend**
+### 🚗 Ride-Sharing Microservices Platform
+**Event-Driven Ride Booking & Driver Matching Backend**
 
 <a href="https://github.com/SathyaReddy515/Uber_Backend_Services_Project">
-  <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/Explore_Project-181717?style=for-the-badge&logo=github" />
 </a>
 
-<kbd>Java</kbd> <kbd>Spring Boot</kbd> <kbd>Apache Kafka</kbd> <kbd>Redis GEO</kbd> <kbd>MySQL</kbd> <kbd>Docker</kbd>
+<br/><br/>
 
-#### Engineering Problem
+<img src="https://skillicons.dev/icons?i=java,spring,kafka,redis,mysql,docker" />
 
-Ride booking requires coordination between ride requests, driver discovery, location tracking, and ride lifecycle management.
+</div>
 
-#### System Design
+> A distributed backend architecture coordinating ride requests, driver discovery, location tracking, and ride lifecycle management.
 
-- Architected three independently deployable Spring Boot microservices:
+**Engineering Highlights**
+
+- Architected three independently deployable Spring Boot services:
   - Ride Service
   - Matching Service
   - Location Service
-- Implemented asynchronous communication using Apache Kafka.
-- Integrated Redis GEO for real-time driver location tracking and proximity-based discovery.
+- Implemented asynchronous service communication using Apache Kafka.
+- Integrated Redis GEO for location tracking and proximity-based driver discovery.
 - Used MySQL for persistent ride data.
 - Orchestrated services and infrastructure using Docker Compose.
-- Diagnosed service integration issues through application log analysis.
+- Investigated service integration issues through application log analysis.
 
-#### Engineering Focus
-
-`Microservices` · `Event-Driven Architecture` · `Redis GEO` · `Service Integration` · `Distributed Systems`
+<sub>Microservices · Event-Driven Architecture · Redis GEO · Service Integration · Distributed Systems</sub>
 
 ---
 
-### 03. Vehiql
+<div align="center">
 
+### 🚘 Vehiql
 **AI-Powered Vehicle Marketplace**
 
 <a href="https://github.com/SathyaReddy515/AI_CarMarket--FullStack-">
-  <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github" />
 </a>
-
 <a href="https://ai-car-market-full-stack.vercel.app/">
-  <img src="https://img.shields.io/badge/Live_Demo-Visit-00C7B7?style=for-the-badge&logo=vercel"/>
+<img src="https://img.shields.io/badge/Live_Demo-00C7B7?style=for-the-badge&logo=vercel" />
 </a>
 
-<kbd>Next.js</kbd> <kbd>React</kbd> <kbd>Gemini API</kbd> <kbd>Prisma</kbd> <kbd>PostgreSQL</kbd> <kbd>Clerk</kbd> <kbd>Arcjet</kbd>
+<br/><br/>
 
-#### Engineering Problem
+<img src="https://skillicons.dev/icons?i=nextjs,react,postgres,prisma" />
 
-Vehicle marketplaces require efficient inventory management, vehicle discovery, structured listings, and secure user interactions.
+</div>
 
-#### System Design
+> A full-stack vehicle marketplace combining intelligent vehicle data extraction, inventory management, and secure buyer interactions.
+
+**Engineering Highlights**
 
 - Built a full-stack vehicle marketplace with inventory management and buyer search.
-- Integrated Google Gemini for vehicle image analysis and automated specification extraction.
-- Designed structured AI responses to populate the application database through Prisma and PostgreSQL.
+- Integrated Google Gemini for vehicle image analysis and specification extraction.
+- Designed structured AI responses to populate the database through Prisma and PostgreSQL.
 - Implemented authentication using Clerk.
 - Integrated Arcjet bot detection and rate limiting.
-- Developed saved vehicles, test-drive scheduling, and an EMI calculator.
+- Developed saved vehicles, test-drive scheduling, and EMI calculation features.
 
-#### Engineering Focus
-
-`Full-Stack Architecture` · `AI Integration` · `Database Design` · `Authentication` · `API Security`
+<sub>Full-Stack Architecture · AI Integration · Database Design · Authentication · API Security</sub>
 
 ---
 
-<!-- ===================================================== -->
-<!--                    TECHNICAL SKILLS                      -->
-<!-- ===================================================== -->
+## ⚙️ Technical Toolkit
 
-## ⚙️ Engineering Toolkit
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,cpp,js,ts,react,nextjs" />
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=kafka,redis,postgres,mysql,mongodb,docker,git,github,postman,maven" />
-</p>
+<div align="center">
 
 ### Languages
-Java · Python · C++ · JavaScript · TypeScript · SQL
 
-### Backend Engineering
-Spring Boot · FastAPI · Node.js · Express.js · REST APIs · Microservices
+<img src="https://skillicons.dev/icons?i=java,python,cpp,js,ts" />
 
-### Distributed Systems
-Apache Kafka · Redis GEO · Event-Driven Architecture · Service Communication
+### Backend & Frameworks
 
-### AI Engineering
-Generative AI · RAG · Embeddings · Vector Search · AI Agents · Prompt Engineering
+<img src="https://skillicons.dev/icons?i=spring,fastapi,nodejs,express" />
 
-### Databases
-PostgreSQL · MySQL · MongoDB · Redis · pgvector
+### Databases & Messaging
 
-### Development Tools
-Git · GitHub · Docker · Docker Compose · Postman · Maven
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,kafka" />
 
-### Computer Science Fundamentals
-Data Structures & Algorithms · Object-Oriented Programming · DBMS · Operating Systems · Computer Networks
+### Frontend
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,bootstrap" />
+
+### Developer Tools
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,postman,maven,vscode" />
+
+</div>
+
+<details>
+<summary><b>View detailed technical skills</b></summary>
+
+| Category | Technologies & Concepts |
+|---|---|
+| Languages | Java, Python, C++, JavaScript, TypeScript, SQL |
+| Backend | Spring Boot, FastAPI, Node.js, Express.js, REST APIs |
+| Architecture | Microservices, Event-Driven Systems, Service Communication |
+| Messaging & Caching | Apache Kafka, Redis, Redis GEO |
+| AI Engineering | Generative AI, RAG, Embeddings, Vector Search, AI Agents |
+| Databases | PostgreSQL, MySQL, MongoDB, Redis, pgvector |
+| Frontend | React, Next.js, HTML, CSS, Bootstrap |
+| Tools | Git, GitHub, Docker, Docker Compose, Postman, Maven |
+| Fundamentals | DSA, OOP, DBMS, Operating Systems, Computer Networks |
+
+</details>
 
 ---
 
-<!-- ===================================================== -->
-<!--                 ENGINEERING PRINCIPLES                   -->
-<!-- ===================================================== -->
+## 🧩 Engineering Principles
 
-## 🧠 Engineering Principles
+<div align="center">
 
-I believe good software engineering goes beyond making an application work.
+| 🏛️ Architecture | 🔧 Maintainability | 🛡️ Reliability |
+|:---:|:---:|:---:|
+| Clear service boundaries | Readable and modular code | Systematic debugging |
+| ⚡ Scalability | 🔐 Security | 📊 Data Integrity |
+| Decoupled communication | Validation and rate limiting | Consistent application state |
 
-- **Separation of Concerns:** Keep business logic, API handling, and data access organized.
-- **Maintainability:** Write code that can be understood, modified, and extended.
-- **Reliability:** Diagnose failures systematically and validate application behavior.
-- **Scalability:** Design services with clear boundaries and communication patterns.
-- **Data Integrity:** Keep database operations and application state consistent.
-- **Security:** Apply authentication, validation, and rate limiting where appropriate.
-- **Continuous Learning:** Understand architectural trade-offs rather than relying only on frameworks.
+</div>
+
+I focus on understanding the engineering trade-offs behind a solution — not just making it work, but making it easier to maintain, extend, and reason about.
 
 ---
 
-<!-- ===================================================== -->
-<!--                      ACHIEVEMENTS                        -->
-<!-- ===================================================== -->
+## 🏆 Problem Solving
 
-## 📈 Problem Solving & Achievements
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-400%2B%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Contest_Rating-1355-blue?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Hackathons-5%2B-purple?style=for-the-badge"/>
-</p>
+<img src="https://img.shields.io/badge/LeetCode-400%2B%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+<img src="https://img.shields.io/badge/Contest_Rating-1355-2563EB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Hackathons-5%2B-8B5CF6?style=for-the-badge" />
+
+<br/><br/>
+
+<a href="https://leetcode.com/u/gurreddysathya382/">
+<img src="https://leetcard.jacoblin.cool/gurreddysathya382?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Profile" />
+</a>
+
+</div>
 
 - Solved 400+ Data Structures and Algorithms problems.
 - Achieved a LeetCode contest rating of 1355.
 - Participated in 5+ hackathons and coding competitions.
 - Active member of the Artificial Intelligence Club.
 
-<p align="center">
-  <a href="https://leetcode.com/u/gurreddysathya382/">
-    <img src="https://leetcard.jacoblin.cool/gurreddysathya382?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Profile"/>
-  </a>
-</p>
-
 ---
-
-<!-- ===================================================== -->
-<!--                     CERTIFICATIONS                       -->
-<!-- ===================================================== -->
 
 ## 🎓 Certifications
 
-- AWS Certified Developer – Associate
-- Oracle Cloud Infrastructure Certified AI Foundations Associate
-- Agentic AI Certified Foundations Associate
-- GitHub Foundations
-- Foundations of Coding: Full-Stack
+<div align="center">
+
+<a href="https://www.credly.com/badges/88018a2d-1f45-4667-9483-bc6324ce50c7/linked_in_profile">
+<img src="https://img.shields.io/badge/AWS-Developer_Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
+</a>
+
+<a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=6F762B3836E02468FD9095C5A13A10D5E2778AE4F22FA1C1E601CDD014863766">
+<img src="https://img.shields.io/badge/Oracle-OCI_AI_Foundations-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
+</a>
+
+<a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=86848A953972E021B0BDE2F1326DFA1392C0B3978EA347B5F27AEAFC42BF788F">
+<img src="https://img.shields.io/badge/Oracle-Agentic_AI_Foundations-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
+</a>
+
+<a href="https://www.credly.com/badges/70c2d667-c64c-4500-bc2e-a6cfbf9ad034/linked_in_profile">
+<img src="https://img.shields.io/badge/GitHub-Foundations-181717?style=for-the-badge&logo=github" />
+</a>
+
+<a href="https://www.coursera.org/account/accomplishments/verify/SX2GMMCNIXAX">
+<img src="https://img.shields.io/badge/Coursera-Full_Stack_Foundations-0056D2?style=for-the-badge&logo=coursera" />
+</a>
+
+</div>
 
 ---
-
-<!-- ===================================================== -->
-<!--                      GITHUB STATS                        -->
-<!-- ===================================================== -->
-
-## 📊 GitHub Activity
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=SathyaReddy515&show_icons=true&theme=github_dark&hide_border=true"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SathyaReddy515&layout=compact&theme=github_dark&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=SathyaReddy515&theme=github-dark-blue&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SathyaReddy515&theme=github-compact&hide_border=true"/>
-</p>
-
----
-
-<!-- ===================================================== -->
-<!--                       EDUCATION                          -->
-<!-- ===================================================== -->
 
 ## 🎓 Education
 
-**Chandigarh University**
+<div align="center">
 
-B.E. Computer Science Engineering — Artificial Intelligence & Machine Learning
+### Chandigarh University
 
-2023 – 2027
+**B.E. Computer Science Engineering**
 
-CGPA: 8.63 / 10
+Artificial Intelligence & Machine Learning
+
+`2023 – 2027` · `CGPA: 8.63 / 10`
+
+</div>
 
 ---
 
-<!-- ===================================================== -->
-<!--                      CONNECT                            -->
-<!-- ===================================================== -->
+## 🤝 Connect With Me
 
-## 🤝 Let's Connect
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/gurreddy-sathya-vardhan-reddy/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-  </a>
-  <a href="mailto:gurreddysathya382@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/SathyaReddy515">
-    <img src="https://img.shields.io/badge/GitHub-Explore-181717?style=for-the-badge&logo=github"/>
-  </a>
-  <a href="https://leetcode.com/u/gurreddysathya382/">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-  </a>
-</p>
+I'm interested in software engineering opportunities, backend development, distributed systems, and AI-powered applications.
 
-<p align="center">
-  <i>Building systems. Solving problems. Engineering better software.</i>
-</p>
+<br/>
+
+<a href="https://www.linkedin.com/in/gurreddy-sathya-vardhan-reddy/">
+<img src="https://img.shields.io/badge/Let's_Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+<a href="mailto:gurreddysathya382@gmail.com">
+<img src="https://img.shields.io/badge/Drop_Me_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://github.com/SathyaReddy515">
+<img src="https://img.shields.io/badge/Explore_My_Code-GitHub-181717?style=for-the-badge&logo=github" />
+</a>
+
+<br/><br/>
+
+**Building systems. Solving problems. Engineering better software.**
+
+</div>
